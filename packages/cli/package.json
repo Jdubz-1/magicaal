@@ -15,7 +15,7 @@
     "@magicaal/compiler": "workspace:*",
     "@magicaal/core": "workspace:*",
     "commander": "^12.1.0",
-    "glob": "^11.0.0",
+    "glob": "^14.0.6",
     "tsx": "^4.19.2"
   },
   "devDependencies": {
